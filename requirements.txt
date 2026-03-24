@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+sentence-transformers
+faiss-cpu
+numpy
+pypdf
+transformers
+torch
+llama-cpp-python
+sentencepiece
+protobuf
+sacremoses

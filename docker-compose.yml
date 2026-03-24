@@ -1,0 +1,14 @@
+services:
+  rag-bot:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      PDF_PATH: "/workspace/MNT_Free_IAS_UPSC_FAQ_English - Draft.pdf"
+      VECTOR_INDEX_PATH: "/app/data/faiss.index"
+      VECTOR_META_PATH: "/app/data/faiss.meta.json"
+      HF_HOME: "/app/.cache/huggingface"
+    volumes:
+      - ..:/workspace
+      - ./data:/app/data
+      - ./hf_cache:/app/.cache/huggingface
